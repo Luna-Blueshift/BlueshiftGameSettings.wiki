@@ -29,6 +29,7 @@ This allows the plugin to create the new Blueprint on the fly based on that clas
 
 ## Adding Properties
 When adding new properties you want to be saved, you must tag them `Config Variable` (the same as adding `Config` to a `UPROPERTY` in C++)
+
 <img width="440" height="437" alt="image" src="https://github.com/user-attachments/assets/1a135f27-6e45-4874-a39a-8477ffbc9195" />
 
 ## Save File
