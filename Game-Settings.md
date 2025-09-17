@@ -32,4 +32,4 @@ You'll notice for Quality Level classes we actually interpret the data as ints.
 
 6. That's it! Now you just need to call `GetValue` and `SetValue` on the CDO of the Blueprint, which we have provided a helper for.
 _(You shouldn't need to instantiate your Blueprint because we work from the class default object)_
-<img width="1337" height="307" alt="image" src="https://github.com/user-attachments/assets/366e1368-93fe-40c0-a61f-120ea631bc1b" />
+<img width="1337" alt="image" src="https://github.com/user-attachments/assets/366e1368-93fe-40c0-a61f-120ea631bc1b" />
