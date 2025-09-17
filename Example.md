@@ -3,17 +3,17 @@ Here's an example of you may use both `BlueshiftBPGameSettings` and the `Game Se
 For this example we'll expose the Anti-Aliasing Method directly, as opposed to using the AA Quality.
 
 1. First we create our enum, we'll call this `EAAMethod`. Fill it out with the AA methods you want to use.
-<img width="683" height="575" alt="image" src="https://github.com/user-attachments/assets/cf69b898-841d-46c2-b431-0f3a55a04e65" />
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/cf69b898-841d-46c2-b431-0f3a55a04e65" />
 
 2. In your Blueprint wrapper (subclass of `UBlueshiftBPGameUserSettings`), add a `EAAMethod` variable, mark it as `Config`.
-<img width="453" height="834" alt="image" src="https://github.com/user-attachments/assets/15ae4a5d-fdaf-46d5-92ad-62eb503ab2b4" />
+<img width="453" alt="image" src="https://github.com/user-attachments/assets/15ae4a5d-fdaf-46d5-92ad-62eb503ab2b4" />
 
 3. Override `OnSetToDefaults` - you can override the default value of your variable here. For example, we want to always assume TAA is the default.
-<img width="675" height="210" alt="image" src="https://github.com/user-attachments/assets/5298c7a8-053d-41f6-bedd-9d6286184743" />
+<img width="675" alt="image" src="https://github.com/user-attachments/assets/5298c7a8-053d-41f6-bedd-9d6286184743" />
 
 4. Override `OnApplySettings` - here we define the behaviour when our `GameUserSettings` are applied.
 In this case, we just call the console command `r.AntiAliasingMethod` and pass in the value. You will notice the AA method doesn't convert its value in the order we defined them in, that's fine and it's a quirk of Unreal's own AA methods under the hood, hence the select node using our enum.
-<img width="1187" height="405" alt="image" src="https://github.com/user-attachments/assets/cc732a1d-8b5c-4008-89e0-3eff4d96d754" />
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/cc732a1d-8b5c-4008-89e0-3eff4d96d754" />
 
 5. Create a new `Game Setting` class, subclassing from `BlueshiftGameSetting_Int` (which is the default for dealing with enums).
 Override `GetValue` and `SetValue` and interface with our Blueprint wrapper using `GetGameUserSettingsBlueprint`.
