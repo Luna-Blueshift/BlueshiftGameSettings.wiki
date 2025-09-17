@@ -18,12 +18,12 @@ In this case, we just call the console command `r.AntiAliasingMethod` and pass i
 5. Create a new `Game Setting` class, subclassing from `BlueshiftGameSetting_Int` (which is the default for dealing with enums).
 Override `GetValue` and `SetValue` and interface with our Blueprint wrapper using `GetGameUserSettingsBlueprint`.
 In this case we want the UI to line up with the order of our AA values, and we've already interpreted their true values in `OnApplySettings`.
-<img width="952" height="257" alt="image" src="https://github.com/user-attachments/assets/af178b26-fe23-46fc-b53a-33fb5447e00a" />
-<img width="753" height="348" alt="image" src="https://github.com/user-attachments/assets/67f60d2d-1326-4147-962a-c1ad0d2a5338" />
+<img width="952" alt="image" src="https://github.com/user-attachments/assets/af178b26-fe23-46fc-b53a-33fb5447e00a" />
+<img width="753" alt="image" src="https://github.com/user-attachments/assets/67f60d2d-1326-4147-962a-c1ad0d2a5338" />
 
 6. Optional: Override `GetOptions` - this allows us to convert our value to a user-facing label using `FText`. We return a `TMap<int32, FText`, where the key is the value, and the value is the label.
 This is useful for interfacing with enums.
-<img width="1066" height="675" alt="image" src="https://github.com/user-attachments/assets/a8a0f7c6-5426-42f7-bf53-a313143ebcfa" />
+<img width="1066" alt="image" src="https://github.com/user-attachments/assets/a8a0f7c6-5426-42f7-bf53-a313143ebcfa" />
 
 7. Implement into the frontend. This will be different for you, but for us we have a framework which allows us to create different widgets which interface with the CDO of the Game Setting class we give it. So here we have a slider that lets us change the Anti Aliasing Method (taken from X-GRAVITY).
-<img width="1606" height="314" alt="image" src="https://github.com/user-attachments/assets/4766ec6e-4b83-417c-ae5b-950986240ab0" />
+<img width="1606" alt="image" src="https://github.com/user-attachments/assets/4766ec6e-4b83-417c-ae5b-950986240ab0" />
