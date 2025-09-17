@@ -40,6 +40,7 @@ This should look familiar if you're used to modifying config files in Unreal.
 ## Events
 We've provided some events which are **thread-safe** (another important point to distinguish naively subclassing `UGameUserSettings`).
 This means you're safe to read/modify console variables as you wish as these events are guaranteed to be called on the Game Thread via an async task.
+
 <img width="526" height="337" alt="image" src="https://github.com/user-attachments/assets/ad5e8b8a-db82-407f-8ac0-3e16c6666d64" />
 
 We've also provided a delegate you can bind to either from your Blueprint or base `BlueshiftGameUserSettings` called `OnApplySettings`, so you can listen to whenever your `GameUserSettings` are applied (i.e. the user hits apply in the settings) and react accordingly.
